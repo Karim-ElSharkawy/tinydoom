@@ -1,0 +1,239 @@
+<!doctype html>
+<!-- Tiny Doom privacy policy, published 2026-12-05 on GitHub Pages (Web/README.md). Matches the SDKs in the build: Play Games Services v2, AdMob + UMP, Unity IAP (Google Play Billing), Play In-App Review; no analytics. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Doom — Privacy Policy</title>
+<meta name="description" content="How Tiny Doom handles your data: what is collected, by whom, why, and how to change your choices or delete it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #12100e; --bg2: #1b1714; --panel: #221d19; --line: #3a312a;
+    --bone: #ece2cc; --text: #d9cfba; --muted: #a39782; --gold: #d4ad55; --gold2: #f0cf7a; --blood: #9b2f2f;
+    --radius: 14px; --max: 860px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    background-image: radial-gradient(ellipse at top, #2a201a 0%, var(--bg) 60%);
+    background-attachment: fixed;
+    font: 400 17px/1.65 "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--gold2); text-underline-offset: 3px; }
+  a:hover { color: var(--bone); }
+  h1, h2, h3 { font-family: "Cinzel", Georgia, serif; color: var(--bone); line-height: 1.25; letter-spacing: .02em; }
+  h1 { font-size: clamp(30px, 6vw, 48px); margin: .2em 0 .3em; }
+  h2 { font-size: clamp(21px, 3.6vw, 27px); margin: 2.2em 0 .6em; padding-bottom: .35em; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 18px; margin: 1.6em 0 .4em; color: var(--gold2); }
+  p, li { max-width: 72ch; }
+  ul, ol { padding-left: 1.3em; }
+  li { margin: .3em 0; }
+  strong { color: var(--bone); }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .92em; }
+  .site-header { position: sticky; top: 0; z-index: 5; background: rgba(18,16,14,.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+  .site-header .in { max-width: var(--max); margin: 0 auto; padding: 12px 16px; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .brand { font-family: "Cinzel", serif; font-weight: 800; color: var(--gold); text-decoration: none; font-size: 19px; letter-spacing: .06em; }
+  .site-header nav a { color: var(--text); text-decoration: none; margin-left: 14px; font-weight: 600; font-size: 15px; }
+  .site-header nav a:first-child { margin-left: 0; }
+  .site-header nav a[aria-current="page"], .site-header nav a:hover { color: var(--gold2); }
+  main { max-width: var(--max); margin: 0 auto; padding: 24px 16px 64px; }
+  .eyebrow { color: var(--gold); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 13px; }
+  .lede { font-size: 19px; color: var(--bone); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 18px 0; }
+  .card.gold { border-color: #6b5527; box-shadow: inset 0 0 0 1px rgba(212,173,85,.15); }
+  .note { color: var(--muted); font-size: 15px; }
+  .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--bg2); color: var(--gold2); font-weight: 800; }
+  tr:last-child td { border-bottom: 0; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .btn { display: inline-block; background: linear-gradient(#e2bd66, #b98d33); color: #1a140c; font-weight: 800; text-decoration: none; padding: 12px 20px; border-radius: 999px; }
+  .btn:hover { color: #000; filter: brightness(1.08); }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; margin: 12px 0; }
+  summary { cursor: pointer; font-weight: 800; color: var(--bone); }
+  details[open] summary { color: var(--gold2); margin-bottom: .5em; }
+  img, video { max-width: 100%; height: auto; border-radius: var(--radius); display: block; }
+  .hero { text-align: center; padding: 18px 0 8px; }
+  .hero .logo { width: min(460px, 100%); margin: 0 auto 10px; border-radius: 0; }
+  .hero .lede { max-width: 40ch; margin: 0 auto 18px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 0; list-style: none; }
+  .pills li { border: 1px solid #6b5527; color: var(--gold2); border-radius: 999px; padding: 4px 12px; font-size: 14px; font-weight: 600; margin: 0; }
+  dl.facts { display: grid; grid-template-columns: minmax(110px, 34%) 1fr; gap: 8px 16px; margin: 0; }
+  dl.facts dt { color: var(--muted); font-weight: 600; }
+  dl.facts dd { margin: 0; color: var(--bone); }
+  .gallery { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .gallery figure { margin: 0; }
+  .gallery figcaption { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  .site-footer .in { max-width: var(--max); margin: 0 auto; padding: 22px 16px 40px; display: flex; gap: 12px 22px; flex-wrap: wrap; justify-content: space-between; }
+  .site-footer a { color: var(--muted); }
+  @media (max-width: 520px) { body { font-size: 16px; } .site-header nav a { margin-left: 10px; font-size: 14px; } }
+</style>
+</head>
+<body>
+<header class="site-header"><div class="in">
+  <a class="brand" href="support.html">TINY DOOM</a>
+  <nav><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+</div></header>
+
+<main>
+  <p class="eyebrow">Privacy Policy</p>
+  <h1>Your data in Tiny Doom</h1>
+  <p class="note">Effective 5 December 2026 · Applies to the Android game <strong>Tiny Doom</strong> published by
+    <strong>Moon One</strong> on Google Play.</p>
+
+  <div class="card gold">
+    <p class="lede" style="margin-top:0">The short version</p>
+    <ul>
+      <li>We have <strong>no accounts of our own</strong>. We never ask for your name, email, photos, contacts or precise location.</li>
+      <li>Your progress lives on your phone. If you sign in to <strong>Google Play Games</strong>, a copy is kept in your Play Games cloud save so you can move it to a new phone.</li>
+      <li>We run <strong>no analytics or tracking of our own</strong>.</li>
+      <li>Ads appear <strong>only when you choose</strong> to watch one for a reward. Google AdMob uses device identifiers to show and measure them; in the EEA, UK and Switzerland they are personalised <strong>only if you agree</strong>.</li>
+      <li>Payments go through <strong>Google Play</strong>. We never see your card details.</li>
+      <li>You can change your choices and <strong>delete your data</strong> in the game: <strong>Settings → Privacy</strong>.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>Tiny Doom is made by <strong>Moon One</strong>, Stralsunder Str. 5, 44135 Dortmund, Germany (“we”, “us”). For the data described
+    here we are the <em>controller</em>, except where we say a partner acts as an independent controller. Contact us any
+    time at <a href="mailto:moonchan.ltd@gmail.com">moonchan.ltd@gmail.com</a>.</p>
+
+  <h2>2. What is collected, by whom, and why</h2>
+
+  <h3>2.1 On your phone only</h3>
+  <p>Your save (gear, Gold, progress, settings) is stored on your device. It is not sent anywhere unless you sign in to
+    Google Play Games (2.2).</p>
+
+  <h3>2.2 Google Play Games: sign-in, cloud save, achievements (optional)</h3>
+  <p>The game offers to sign you in to <strong>Google Play Games Services</strong> when it starts. If you are signed in,
+    Google gives the game your Play Games player ID, gamer name and avatar; a copy of your save is kept in your Play Games
+    <strong>Saved Games</strong>; achievements, leaderboard scores and a short end-of-run summary (stage, result, time,
+    level reached) are recorded by Google Play Games. If you decline, the game works the same without them.</p>
+  <ul>
+    <li><strong>Why:</strong> to keep your progress safe, let you continue on another phone, and give you achievements and leaderboards.</li>
+    <li><strong>Who:</strong> Google, under Google's privacy policy.</li>
+    <li><strong>Legal basis (EEA/UK):</strong> performance of our contract with you (providing the feature you use).</li>
+  </ul>
+
+  <h3>2.3 Rewarded ads (only when you choose to watch)</h3>
+  <p>The game shows a video ad only when you tap a button to watch one for a reward. Ads come from <strong>Google
+    AdMob</strong>. To show, cap, measure and protect ads against fraud, Google collects your device's advertising ID and
+    app set ID, your IP address and the approximate location derived from it, device and app details, and how you
+    interact with ads. Ads are limited to content rated for teens and are never aimed at children.</p>
+  <ul>
+    <li><strong>Who:</strong> Google, as an <strong>independent controller</strong> for this data, under its own policies (links in §8).</li>
+    <li><strong>Personalised ads:</strong> in the EEA, UK and Switzerland we ask for your consent first, with Google's consent tool; if you say no, ads are not personalised but are still measured and protected against fraud. Anywhere, you can choose <strong>BASIC ADS</strong> in <strong>Settings → Privacy</strong>.</li>
+    <li><strong>Legal basis (EEA/UK):</strong> consent for personalised advertising and for storing or reading identifiers on your device; legitimate interest for non-personalised ads, frequency capping and fraud prevention.</li>
+    <li>You can also reset or delete your advertising ID in Android's settings (Settings → Privacy → Ads, wording varies by phone).</li>
+  </ul>
+
+  <h3>2.4 Purchases</h3>
+  <p>Purchases are made through <strong>Google Play Billing</strong>; Google handles your payment details under its own
+    terms and privacy policy. The game, through <strong>Unity In-App Purchasing</strong>, receives the order ID, the
+    product bought and a purchase token, so it can deliver and restore what you bought; Unity's purchasing service keeps a
+    record of the purchase. <strong>Legal basis:</strong> performance of our contract with you; legal obligations (tax and
+    accounting records).</p>
+
+  <h3>2.5 Ratings</h3>
+  <p>After some wins the game may show Google Play's own rating card. Your rating and review go to Google Play under
+    Google's terms; the game never sees them.</p>
+
+  <h3>2.6 When you write to us</h3>
+  <p>If you email support, we receive your email address and whatever you send (for example a screenshot). We use it
+    only to answer you. <strong>Legal basis:</strong> legitimate interest in helping you, or contract where it concerns a
+    purchase.</p>
+
+  <h3>What we do not collect</h3>
+  <p>No name or email inside the game, no precise (GPS) location, no contacts, photos, files, microphone or camera, no
+    chat or messages between players, no gameplay analytics, no data about other apps on your phone.</p>
+
+  <h2>3. Summary table</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Service</th><th>Data</th><th>Purpose</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>Google Play Games Services</td><td>Play Games player ID, gamer name, avatar, saved game, achievements, scores, end-of-run summary</td><td>Sign-in, cloud save, achievements, leaderboards</td><td>Google</td></tr>
+      <tr><td>Google AdMob (with Google's consent tool)</td><td>Advertising ID, app set ID, IP and approximate location, ad interactions, diagnostics</td><td>Rewarded ads, measurement, fraud prevention</td><td>Independent controller</td></tr>
+      <tr><td>Google Play Billing, Unity IAP</td><td>Order ID, product, purchase token, purchase history</td><td>Selling, delivering and restoring purchases</td><td>Google; Unity</td></tr>
+      <tr><td>Google Play In-App Review</td><td>Your rating, if you give one (sent to Google, not to us)</td><td>Ratings</td><td>Google</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>4. Sharing</h2>
+  <p>We share data only with the partners above, for the purposes above, and when the law requires it (for example a
+    valid court order) or to protect players and the game from fraud. If Moon One is sold or merged, this policy
+    keeps applying to your data. <strong>We do not sell your data for money.</strong> Letting Google use identifiers
+    for personalised ads can count as “selling” or “sharing” under some US state laws, which is why you can choose BASIC
+    ads (§6).</p>
+
+  <h2>5. How long we keep it</h2>
+  <ul>
+    <li><strong>Save on your phone:</strong> until you delete it in the game or uninstall.</li>
+    <li><strong>Cloud save, achievements, scores:</strong> until you delete them (in the game, or in your Play Games profile).</li>
+    <li><strong>Purchase records:</strong> as long as tax and accounting law requires.</li>
+    <li><strong>Support emails:</strong> up to 24 months after your request is resolved.</li>
+    <li><strong>Google (Play Games, AdMob, Play Billing):</strong> according to Google's own policies (§8).</li>
+  </ul>
+
+  <h2>6. Your choices and rights</h2>
+  <h3>In the game: Settings → Privacy</h3>
+  <ul>
+    <li><strong>Ads</strong> — switch between personalised and BASIC ads.</li>
+    <li><strong>Ad privacy options</strong> — where the law requires it, reopen Google's consent form and change your answer at any time.</li>
+    <li><strong>Delete my data</strong> — <strong>Erase save</strong> (Settings → Game) erases your save on the phone and its
+      Play Games cloud copy. This cannot be undone. Purchases stay with your Google account and can be restored.</li>
+  </ul>
+  <h3>By email</h3>
+  <p>Write to <a href="mailto:moonchan.ltd@gmail.com">moonchan.ltd@gmail.com</a> to ask for a copy of your data, a correction,
+    deletion, or to object to or restrict processing. We answer within one month. We may ask for information that proves
+    the data is yours, and we never ask for a password.</p>
+  <h3>Your rights</h3>
+  <p>Depending on where you live (for example under the GDPR in the EEA, the UK GDPR, or US state privacy laws such as
+    California's), you may have the right to access, correct, delete or port your data, to object to or restrict its use,
+    to withdraw consent at any time (this does not affect what happened before), and to opt out of the sale or sharing
+    of personal data. We will not treat you differently for using these rights. You can also complain to your data
+    protection authority.</p>
+  <h3>Google</h3>
+  <p>Data held by Google Play Games can be managed or deleted in your
+    <a href="https://play.google.com/games/profile">Play Games profile</a> and
+    <a href="https://myaccount.google.com">Google Account</a>. To control ads from Google across apps, use
+    <a href="https://myadcenter.google.com">My Ad Center</a>.</p>
+
+  <h2>7. Children</h2>
+  <p>Tiny Doom is meant for players aged <strong>13 and over</strong> and is not directed at children. We do not
+    knowingly collect personal data from children under 13. If you believe a child under 13 has used the game and data
+    was collected, contact us and we will delete it. If you are below the age at which you can consent to data use in
+    your country, ask a parent or guardian before agreeing to personalised ads.</p>
+
+  <h2>8. Our partners' privacy policies</h2>
+  <ul>
+    <li>Google — <a href="https://policies.google.com/privacy">Privacy Policy</a> (covers Google Play, Play Games Services, Play Billing and In-App Review)</li>
+    <li>Google AdMob — <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>
+      · <a href="https://policies.google.com/technologies/ads">Advertising</a></li>
+    <li>Unity (In-App Purchasing) — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Game Player and App User Privacy Policy</a></li>
+  </ul>
+
+  <h2>9. Security and transfers</h2>
+  <p>All data the game sends is encrypted in transit (HTTPS/TLS). Our partners may process data in the United States and
+    other countries; where data leaves the EEA or UK they rely on the safeguards described in their policies, such as the
+    European Commission's standard contractual clauses.</p>
+
+  <h2>10. Changes</h2>
+  <p>If we change this policy we will update the date at the top, and for important changes we will tell you in the game
+    before they apply.</p>
+
+  <h2>11. Contact</h2>
+  <p>Moon One · Stralsunder Str. 5, 44135 Dortmund, Germany · <a href="mailto:moonchan.ltd@gmail.com">moonchan.ltd@gmail.com</a></p>
+</main>
+
+<footer class="site-footer"><div class="in">
+  <span>© Moon One. Tiny Doom.</span>
+  <span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span>
+</div></footer>
+</body>
+</html>
